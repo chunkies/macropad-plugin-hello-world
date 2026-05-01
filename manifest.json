@@ -1,41 +1,33 @@
 {
+  "$schema": "https://raw.githubusercontent.com/chunkies/macropad/master/sdk/manifest.schema.json",
   "id": "hello-world",
   "name": "Hello World",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Example plugin — sends a desktop notification and opens a URL. Use this as a starting point for building your own plugin.",
   "author": "MacroPad Team",
+  "authorUrl": "https://github.com/chunkies",
+  "homepage": "https://github.com/chunkies/macropad-plugin-hello-world",
+  "icon": "👋",
+  "license": "MIT",
   "minAppVersion": "1.0.0",
   "actions": [
     {
       "key": "hello-world.notify",
       "label": "Send notification",
       "componentType": "button",
-      "description": "Shows a desktop notification with a custom message.",
+      "description": "Shows a native desktop notification with a custom message.",
       "params": [
-        {
-          "key": "message",
-          "label": "Message",
-          "type": "text",
-          "placeholder": "MacroPad says hello!",
-          "default": "MacroPad says hello!"
-        }
+        { "key": "message", "label": "Message", "type": "text", "placeholder": "MacroPad says hello!", "default": "MacroPad says hello!" }
       ]
     },
     {
       "key": "hello-world.openUrl",
       "label": "Open URL in browser",
       "componentType": "button",
-      "description": "Opens a URL in the default browser.",
+      "description": "Opens a URL in the default browser. Works on Linux, macOS, and Windows.",
       "params": [
-        {
-          "key": "url",
-          "label": "URL",
-          "type": "text",
-          "placeholder": "https://example.com"
-        }
+        { "key": "url", "label": "URL", "type": "text", "placeholder": "https://example.com" }
       ]
     }
-  ],
-  "homepage": "https://github.com/chunkies/macropad-plugin-hello-world",
-  "authorUrl": "https://github.com/chunkies"
+  ]
 }
